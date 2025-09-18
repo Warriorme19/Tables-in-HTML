@@ -1,0 +1,29 @@
+<table border="1">
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Subject</th>
+      <th>Marks</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>Riya</td>
+      <td>Math</td>
+      <td>95</td>
+    </tr>
+    <tr>
+      <td>Aman</td>
+      <td>Science</td>
+      <td>88</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="2">Total Students</td>
+      <td>2</td>
+    </tr>
+  </tfoot>
+</table>
